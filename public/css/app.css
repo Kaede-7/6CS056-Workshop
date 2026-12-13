@@ -52,6 +52,10 @@ body {
     cursor: pointer;
     font-size: 14px;
 }
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
 .alert {
     padding: 10px 14px;
     margin-bottom: 16px;
@@ -81,6 +85,8 @@ td {
 }
 .form-group input[type="text"],
 .form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="search"],
 .form-group input[type="date"],
 .form-group input[type="number"],
 .form-group select,
